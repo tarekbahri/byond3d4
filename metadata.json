@@ -1,0 +1,10 @@
+{
+  "name": "Remix BEYOND3D — Stage Lighting \u0026 Laser Visualizer",
+  "description": "Interactive 3D concert stage lighting, volumetric moving-head, and RGB laser show visualizer with stage builder, live console, and Web Audio reactivity.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
